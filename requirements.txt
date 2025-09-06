@@ -1,0 +1,19 @@
+fastapi==0.112.0
+uvicorn[standard]==0.30.3
+python-multipart==0.0.9
+Pillow==10.4.0
+pytesseract==0.3.10
+pdf2image==1.17.0
+pydicom==2.4.4
+numpy==1.26.4
+scikit-learn==1.5.1
+transformers==4.43.3
+torch>=2.3.0; platform_system!="Windows"  # optional; skip strict on Windows
+sentencepiece==0.2.0
+accelerate==0.33.0
+
+
+
+
+
+
